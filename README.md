@@ -65,7 +65,7 @@
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=clinton2111&show_icons=true&hide_border=true&theme=transparent&icon_color=6EA8FE&title_color=6EA8FE&hide=contribs,prs" alt="Clinton's GitHub stats" height="160" />
+<img src="https://github-readme-stats.vercel.app/api?username=clinton2111&show_icons=true&hide_border=true&theme=transparent&icon_color=6EA8FE&title_color=6EA8FE&rank_icon=github&hide=contribs,prs" alt="Clinton's GitHub stats" height="160" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=clinton2111&layout=compact&hide_border=true&theme=transparent&title_color=6EA8FE&langs_count=8" alt="Top languages" height="160" />
 
 </div>
