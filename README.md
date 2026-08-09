@@ -2,30 +2,44 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=900&center=true&vCenter=true&width=460&height=70&color=6EA8FE&lines=Hello;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF;%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87;%D9%85%D8%B1%D8%AD%D8%A8%D8%A7;I'm+Clinton+%F0%9F%91%8B" alt="Hello, I'm Clinton" />
 
-### Full-Stack Web Developer · Dubai, UAE 🇦🇪
+### Senior full-stack engineer | Dubai, UAE 🇦🇪
 
-*I build web & mobile apps that are fast, reliable, and easy to use —*
-*turning real business needs into clean, maintainable software, and improving performance along the way.*
+*I have spent 9 years building production systems at scale. I am now focused on LLM orchestration, RAG pipelines, and agent architecture.*
 
 [![Open to Work](https://img.shields.io/badge/Open_to_Work-Seeking_new_opportunities-2EA043?style=flat-square)](https://www.linkedin.com/in/clinton2111/)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clinton2111/)
 
-🟢 **I'm currently open to work and looking for new opportunities** — let's talk.
+🟢 I'm open to work and looking for my next opportunity. [Get in touch](https://www.linkedin.com/in/clinton2111/).
 
 </div>
 
 ---
 
-### ⚡ A few things I'm proud of
+### ⚡ Work I'm proud of
 
-- 🔎 Migrated a legacy text search to a modern engine (Manticore) — **~60% faster** search responses
-- 📱 Shipped features, upgrades & fixes for a **React Native** app to sharpen the user experience
-- 🚀 Lifted **SEO & site performance** through code optimization and performance engineering
+- 🔎 Migrated search to Manticore and cut response times by about 60%
+- ⚙️ Redesigned a worker process and cut processing time by more than 80%
+- 📱 Shipped and maintained a production React Native app
+- 🚀 Migrated an Angular app to React, improving its SEO and performance
+- 🤖 Studying LLM internals through Ed Donner's LLM Engineering program
 
 ---
 
-### 🛠️ What I work with
+### 🧭 Where I'm headed
+
+I use Claude Code every day in production engineering and hold Anthropic certifications for Claude and Claude Code. I'm learning to build RAG pipelines, agent workflows, and LLM orchestration systems. That work draws on my background in search, queues, and infrastructure at scale.
+
+---
+
+### 🛠️ Tools I use
+
+**AI & LLM**
+<br>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 
 **Languages**
 <br>
@@ -61,12 +75,12 @@
 
 <div align="center">
 
-💡 *I build the boring kind of good software — fast, reliable, and easy to use, with a UI that gets out of the way.*
+💡 *I like software that is fast, reliable, and easy to use. I apply the same standards to AI systems.*
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=clinton2111&show_icons=true&hide_border=true&theme=transparent&icon_color=6EA8FE&title_color=6EA8FE&rank_icon=github&hide=contribs,prs" alt="Clinton's GitHub stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=clinton2111&layout=compact&hide_border=true&theme=transparent&title_color=6EA8FE&langs_count=8" alt="Top languages" height="160" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=clinton2111&theme=transparent" alt="Clinton's GitHub stats" height="160" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=clinton2111&theme=transparent" alt="Top languages by repository" height="160" />
 
 </div>
 
